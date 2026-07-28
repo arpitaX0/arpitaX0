@@ -1,16 +1,21 @@
-## Hi there 👋
+👋 Hi, I’m Arpita
 
-<!--
-**arpitaX0/arpitaX0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science & Engineering Student
+💻 Full-Stack Developer | Python Programmer | Data Analytics Enthusiast
+🤖 Exploring Generative AI & Intelligent Systems
 
-Here are some ideas to get you started:
+🚀 Passionate about building end-to-end web applications, solving real-world problems with code, and experimenting with AI-driven solutions.
+🧠 Strong interest in Python, Full-Stack Development, Data Analytics, and Generative AI.
+🎨 Also skilled in video editing & graphic design, blending creativity with technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+📌 Currently focusing on:
+
+~Full-Stack Web Development 🌐
+~Python, DSA & Clean Coding 🧩
+~Data Analytics & Visualization 📊
+~Generative AI & LLM-based applications 🤖
+🤝 Open to collaborations, internships, and learning opportunities.
+✨ Build • Learn • Innovate • Repeat 🚀
+
